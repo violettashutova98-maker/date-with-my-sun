@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6eee7">
+<title>Особенное приглашение ♡</title>
+<style>
+:root{
+ --olive:#343b27;--olive2:#4b5238;--olive-light:#73785a;
+ --wine:#681f38;--wine2:#8b3450;--cream:#f4eadb;--champagne:#d7bd8a;
+ --ink:#33252a;--muted:#79675c;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;color:var(--ink);
+ font-family:Georgia,"Times New Roman",serif;
+ background:
+  radial-gradient(ellipse at 18% 15%,#7c815c 0,transparent 34%),
+  radial-gradient(ellipse at 90% 85%,#20291e 0,transparent 40%),
+  linear-gradient(135deg,#252d20 0%,#4a5036 48%,#23291f 100%);
+ overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;opacity:.1;
+ background-image:radial-gradient(#ead8b6 .7px,transparent .7px);background-size:8px 8px;
+}
+body:after{
+ content:"";position:fixed;inset:12px;border:1px solid #d5bd8a55;pointer-events:none;
+}
+main{min-height:100vh;display:grid;place-items:center;padding:36px 18px;perspective:1200px}
+.invite{
+ width:min(100%,600px);position:relative;text-align:center;
+ padding:clamp(34px,7vw,68px) clamp(24px,7vw,62px);
+ background:
+  linear-gradient(145deg,#fff9efed,#e9dbc9f5 48%,#f8eee1f2);
+ border:1px solid #d8c08b;
+ box-shadow:0 40px 90px #10160f99,0 12px 28px #171d1599,inset 0 1px 0 #fff;
+ transform:rotateX(1.4deg);
+}
+.invite:before{
+ content:"";position:absolute;inset:10px;border:1px solid #b69a6b80;pointer-events:none;
+}
+.invite:after{
+ content:"";position:absolute;width:105px;height:105px;right:-20px;top:-20px;
+ background:radial-gradient(circle at 30% 30%,#9b4a60,#681f38 55%,#351522 100%);
+ border-radius:50%;box-shadow:inset -8px -10px 18px #24111b66,inset 5px 5px 12px #ffffff38,0 12px 22px #29141d55;
+ opacity:.92;z-index:0;
+}
+.topline{position:relative;z-index:1;font:10px/1.7 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--olive)}
+h1{
+ position:relative;z-index:1;font-size:clamp(43px,10vw,72px);font-weight:400;
+ line-height:.97;letter-spacing:-.05em;color:var(--wine);
+ margin:28px 0 17px;text-shadow:0 1px 0 #fff7e9,0 3px 0 #d9c6ae;
+}
+h1 em{font-size:.64em;font-weight:400;color:#41482e}
+.lead{position:relative;z-index:1;font-size:clamp(17px,4vw,21px);line-height:1.55;margin:0 auto;max-width:390px}
+.divider{height:1px;width:72px;background:linear-gradient(90deg,transparent,var(--champagne),transparent);margin:28px auto}
+.timeblock{font:10px/1.9 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--olive-light)}
+.time{font-size:32px;letter-spacing:.03em;color:var(--wine);margin:5px 0 20px;text-shadow:0 1px 0 #fff}
+.ready{font-size:25px;color:var(--olive);margin:8px 0 0;text-shadow:0 1px 0 #fff}
+.message{font-size:17px;line-height:1.8;max-width:420px;margin:0 auto;color:#46363a}
+.signature{font-size:21px;font-style:italic;color:var(--wine);margin-top:27px}
+.heart{display:inline-block;color:var(--wine2);text-shadow:0 2px 3px #8b345044;animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+.actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+button{
+ margin-top:28px;border:1px solid #a87b60;
+ background:linear-gradient(145deg,#8b3450,#681f38 58%,#4b1729);
+ color:#fff5e8;padding:15px 24px;font:10px Arial,sans-serif;
+ letter-spacing:.14em;text-transform:uppercase;cursor:pointer;
+ box-shadow:0 7px 0 #3f1425,0 12px 20px #45192a35,inset 0 1px 0 #ffffff45;
+ transition:transform .2s,box-shadow .2s,filter .2s;
+}
+button:hover{transform:translateY(-3px);filter:brightness(1.08);box-shadow:0 10px 0 #3f1425,0 18px 24px #45192a40,inset 0 1px 0 #ffffff45}
+button:active{transform:translateY(3px);box-shadow:0 3px 0 #3f1425,0 5px 10px #45192a35}
+button.maybe{background:linear-gradient(145deg,#707653,#3d452e 70%,#2d3424);border-color:#9b9c75;box-shadow:0 7px 0 #252b1e,0 12px 20px #20281c40,inset 0 1px 0 #ffffff40}
+button.maybe:hover{box-shadow:0 10px 0 #252b1e,0 18px 24px #20281c40,inset 0 1px 0 #ffffff40}
+.small{font:9px Arial,sans-serif;letter-spacing:.2em;color:#8b755c;margin-top:22px;text-transform:uppercase}
+.hidden{display:none}
+#response{font-size:20px;color:var(--wine);line-height:1.6;margin-top:24px;animation:fade .5s ease both}
+#maybeResponse{font:13px/1.6 Arial,sans-serif;color:var(--olive);margin-top:17px}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){
+ main{padding:28px 14px}.invite{padding-top:48px;padding-bottom:48px}
+ .invite:after{width:75px;height:75px;right:-12px;top:-12px}
+ .message{font-size:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<article class="invite">
+<div class="topline">личное приглашение · только для тебя</div>
+<h1>Моему любимому<br><em>Андрею</em> <span class="heart">♡</span></h1>
+<p class="lead">Хочу пригласить тебя<br>на особенное свидание.</p>
+<div class="divider"></div>
+<p class="message">Сегодня нас ждёт маленькое романтическое приключение.</p>
+<div class="timeblock">Начало нашего вечера</div>
+<div class="time">20:00</div>
+<div class="timeblock">Будь готов</div>
+<div class="ready">19:30</div>
+<div class="divider"></div>
+<p class="message">Куда именно — пока секрет, но обещаю: этот вечер мы запомним надолго.</p>
+<p class="message" style="margin-top:16px">Прошу тебя быть красивым, нарядным и с хорошим настроением.</p>
+<p class="message" style="margin-top:16px">А дальше позволь мне обо всём позаботиться.</p>
+<p class="signature">С любовью и предвкушением,<br>твоя Виолетта <span class="heart">♡</span></p>
+<div class="actions">
+<button onclick="reveal()">С радостью ♡</button>
+<button class="maybe" onclick="maybe()">Я подумаю…</button>
+</div>
+<div id="response" class="hidden">Приглашение принято!<br>До встречи, любимый. <span class="heart">♡</span></div>
+<div id="maybeResponse" class="hidden" style="font:14px/1.5 Arial,sans-serif;color:var(--muted);margin-top:16px">Хмм… кнопка «подумаю» временно не принимает решения 😌<br>Попробуй ещё раз, любимый ♡</div>
+<div class="small">вечер для нас двоих</div>
+</article>
+</main>
+<script>
+function reveal(){
+ const r=document.getElementById('response');
+ r.classList.remove('hidden');
+ document.getElementById('maybeResponse').classList.add('hidden');
+ document.querySelector('.actions').classList.add('hidden');
+}
+function maybe(){
+ const r=document.getElementById('maybeResponse');
+ r.classList.remove('hidden');
+}
+</script>
+</body>
+</html>
